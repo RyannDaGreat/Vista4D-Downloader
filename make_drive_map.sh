@@ -1,0 +1,1 @@
+rclone lsf -R gdrive:JordanAWSDownloads --format "ip" --files-only --separator " | " | tee drive_map.txt
